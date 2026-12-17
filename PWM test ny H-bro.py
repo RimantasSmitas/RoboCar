@@ -36,4 +36,3 @@ while True:
             pi_pwm1.ChangeDutyCycle(duty)
             sleep(0.1)
             print("Slowing reverse: {}%".format(duty))
-            sleep(0.1)
