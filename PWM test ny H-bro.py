@@ -20,17 +20,20 @@ pi_pwm1.start(0)
 
 #start PWM of required Duty Cycle 
 while True:
-    pi_pwm1.ChangeDutyCycle(0)
     for duty in range(0,101,1):
         pi_pwm.ChangeDutyCycle(duty) #provide duty cycle in the range 0-100
         sleep(0.1)
+        print("Acceleration: {}%".format(duty))
     for duty in range(100,0,-1):
         pi_pwm.ChangeDutyCycle(duty)
         sleep(0.1)
-    pi_pwm.ChangeDutyCycle(0)
+        print("Deceleration: {}%".format(duty))
     for duty in range(0,101,1):
             pi_pwm1.ChangeDutyCycle(duty) #provide duty cycle in the range 0-100
             sleep(0.1)
+            print("Reversing: {}%".format(duty))
     for duty in range(100,0,-1):
             pi_pwm1.ChangeDutyCycle(duty)
+            sleep(0.1)
+            print("Slowing reverse: {}%".format(duty))
             sleep(0.1)
