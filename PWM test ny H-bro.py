@@ -29,10 +29,10 @@ while True:
         sleep(0.1)
         print("Deceleration: {}%".format(duty))
     for duty in range(0,101,1):
-            pi_pwm1.ChangeDutyCycle(duty) #provide duty cycle in the range 0-100
-            sleep(0.1)
-            print("Reversing: {}%".format(duty))
+        pi_pwm1.ChangeDutyCycle(duty) #provide duty cycle in the range 0-100
+        sleep(0.1)
+        print("Reversing: {}%".format(duty))
     for duty in range(100,0,-1):
-            pi_pwm1.ChangeDutyCycle(duty)
-            sleep(0.1)
-            print("Slowing reverse: {}%".format(duty))
+        pi_pwm1.ChangeDutyCycle(duty)
+        sleep(0.1)
+        print("Slowing reverse: {}%".format(duty))
